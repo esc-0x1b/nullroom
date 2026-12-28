@@ -55,3 +55,7 @@ Ograniczenia:
 - Pliki nie są sprawdzane pod kątem wirusów.
 
 Klucz adresu `.onion` leży w `~/.local/share/nullroom/host`. Nie należy go nikomu udostępniać ani dodawać do repozytorium.
+
+## Licencja
+
+[MIT](LICENSE)
